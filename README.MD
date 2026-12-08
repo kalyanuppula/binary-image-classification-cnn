@@ -67,22 +67,6 @@ flowchart TD
 | Dense | 128 units, ReLU | Learn feature combinations |
 | Output Dense | 1 unit, Sigmoid | Predict the binary class |
 
-## 🖼️ Visual Results
-
-Add your generated plots or sample prediction images to an `images/` folder in the repository, then uncomment or update the image paths below.
-
-<!--
-### Training Accuracy
-![Training Accuracy](images/accuracy-plot.png)
-
-### Training Loss
-![Training Loss](images/loss-plot.png)
-
-### Sample Predictions
-![Sample Predictions](images/sample-predictions.png)
--->
-
-> **Tip:** Screenshots and plots should be generated from your actual notebook/model results. Avoid adding illustrative images as if they were measured results.
 
 ## 🛠️ Tech Stack
 
@@ -95,23 +79,20 @@ Add your generated plots or sample prediction images to an `images/` folder in t
 ## 📂 Repository Structure
 
 ```text
-cnn-cat-vs-dog-image-classification/
-├── images/                         # Plots and sample prediction visuals
-├── notebooks/
-│   └── cnn_cat_dog_classification.ipynb
+Convolution Neural Networks/
+├── cnn.py                       
+├── cnn_cat_dog_classification.ipynb
 ├── README.md
 └── requirements.txt
+└── dataset
 ```
-
-*Adjust the structure above to match the files actually present in your repository.*
 
 ## 🚀 Getting Started
 
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/kalyanuppula/cnn-cat-vs-dog-image-classification.git
-cd cnn-cat-vs-dog-image-classification
+git clone https://github.com/kalyanuppula/binary-image-classification-cnn
 ```
 
 ### 2. Install dependencies
@@ -122,7 +103,10 @@ pip install -r requirements.txt
 
 ### 3. Prepare the dataset
 
-Arrange the dataset according to the directory structure expected by your notebook and data loader. Update the dataset path in the notebook if required.
+└── dataset
+      └──  single_prediction
+      └──  test_set
+      └──  training_set 
 
 ### 4. Run the notebook
 
